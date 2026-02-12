@@ -1,0 +1,11 @@
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS
+.DS_Store
+
+node_modules/*
+node_modules/

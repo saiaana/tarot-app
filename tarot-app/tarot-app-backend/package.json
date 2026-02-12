@@ -1,0 +1,20 @@
+{
+  "name": "tarot-app-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Tarot App - OpenAI integration",
+  "main": "api/tarot.js",
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod"
+  },
+  "keywords": ["tarot", "api", "vercel", "openai"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/node": "^5.5.28"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
